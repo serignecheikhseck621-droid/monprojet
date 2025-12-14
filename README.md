@@ -1,2 +1,2 @@
-# monprojet
-passionn par le developppement web .en phase  d'apprentissageet pret a coder mes premiers projets 
+# Gainde
+​Étudiant(e) en developpement web cherchant à appliquer mes connaissances en html,css et javascript. Mes premières contributions sont ici.  
